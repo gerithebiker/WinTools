@@ -1,0 +1,4 @@
+# Preserve Authenticode-signed PowerShell files
+*.ps1  -text
+*.psm1 -text
+*.psd1 -text
